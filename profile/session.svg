@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" role="img" aria-labelledby="title desc">
+  <title id="title">One typo fix, two views</title>
+  <desc id="desc">Illustrative session. The Git diff shows a spelling correction in README.md. Flowveil also observes a read of .env and a network send. The contents of the send are unknown.</desc>
+  <defs>
+    <radialGradient id="glow" cx="68%" cy="45%" r="65%">
+      <stop stop-color="#362471"/><stop offset="1" stop-color="#0d0c15"/>
+    </radialGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".9" fill="#b4a2ff" opacity=".22"/>
+    </pattern>
+    <linearGradient id="edge"><stop stop-color="#4c3f81"/><stop offset=".55" stop-color="#b3a2ff"/><stop offset="1" stop-color="#54458a"/></linearGradient>
+  </defs>
+  <rect width="960" height="324" rx="16" fill="url(#glow)"/>
+  <rect width="960" height="324" rx="16" fill="url(#dots)"/>
+  <g font-family="Inter, -apple-system, system-ui, sans-serif" fill="#f6f5ff">
+    <g fill="none" stroke="#b39fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M35 31l10 9-10 9m17 0h12"/>
+    </g>
+    <text x="82" y="49" font-size="25" font-weight="600" letter-spacing="-.6">Fix a typo in README.md</text>
+    <text x="926" y="45" text-anchor="end" fill="#cec4ed" font-size="13" font-weight="600" letter-spacing="1.8">SYNTHETIC EXAMPLE</text>
+    <rect x="32" y="82" width="356" height="208" rx="12" fill="#12111d" stroke="#494658"/>
+    <rect x="444" y="82" width="484" height="208" rx="12" fill="#161329" stroke="url(#edge)"/>
+    <path d="M388 186h54m-8-8 8 8-8 8" fill="none" stroke="#ac99ff" stroke-width="2"/>
+    <path d="M32 141h356m56 0h484" stroke="#38344e"/>
+    <g font-weight="600" font-size="21">
+      <path d="M60 104v16q0 7 7 7h8m-15-14h13q6 0 6-6v-3" fill="none" stroke="#c1bbd6" stroke-width="2"/>
+      <g fill="#12111d" stroke="#c1bbd6" stroke-width="2"><circle cx="60" cy="103" r="4"/><circle cx="79" cy="103" r="4"/><circle cx="79" cy="127" r="4"/></g>
+      <text x="97" y="120">Git diff</text>
+      <path d="M471 103h25m-25 9h18m-18 9h9" stroke="#a991ff" stroke-width="5" stroke-linecap="round"/>
+      <text x="510" y="120">Flowveil</text>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">
+      <text x="364" y="119" text-anchor="end" fill="#bcb8cf">README.md</text>
+      <text x="902" y="119" text-anchor="end" fill="#c0b7f6">agent · PID 201</text>
+      <rect x="50" y="167" width="320" height="42" rx="6" fill="#34202f"/>
+      <rect x="50" y="219" width="320" height="42" rx="6" fill="#15302c"/>
+      <text x="65" y="194" fill="#ffadbc">− Run npm instal</text>
+      <text x="65" y="246" fill="#8dedd1">+ Run npm install</text>
+      <path d="M475 175v81" stroke="#72679d" stroke-width="2"/>
+      <rect x="493" y="196" width="416" height="38" rx="6" fill="#3a2b26"/>
+      <circle cx="475" cy="175" r="5" fill="#b5a4ff"/>
+      <circle cx="475" cy="215" r="10" fill="#513929"/><circle cx="475" cy="215" r="5" fill="#ffbd69"/>
+      <circle cx="475" cy="255" r="5" fill="#b5a4ff"/>
+      <g fill="#bcb1eb"><text x="506" y="181">10:00:05</text><text x="506" y="261">10:00:07</text></g>
+      <text x="626" y="181">Read README.md</text>
+      <g fill="#ffca83"><text x="506" y="221">10:00:06</text><text x="626" y="221" font-weight="700">Read .env</text><text x="893" y="221" text-anchor="end">64 B</text></g>
+      <text x="626" y="261">Sent 512 B over TCP</text>
+    </g>
+  </g>
+</svg>

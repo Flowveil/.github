@@ -1,24 +1,23 @@
-# What did your AI agent do on your computer?
+# See what your AI agent did beyond the diff.
 
-You asked an agent to edit a README. It changed three lines. **What else happened while it worked?**
+You asked for a typo fix. **Would you know if your agent also read your `.env`?**
 
-Flowveil helps you inspect the activity behind a task. Follow an agent and the processes it starts, see which files appear in the session, and review network activity alongside them. It works at the operating system level, so you can use it across agents without a vendor integration.
+![A synthetic example. Git shows a one-letter fix in README.md. Flowveil shows the same agent reading .env and sending 512 bytes a second later.](https://raw.githubusercontent.com/Flowveil/.github/main/profile/session.svg)
 
-## Reading the evidence
+Flowveil puts **file access, child processes, and network activity** on a local timeline. Follow the agent you already use, including the tools it starts. No account, cloud service, or AI tokens required.
 
-Imagine you marked a folder as private before starting the task. Here’s how to interpret three possible observations.
+**Did the agent send your secrets?** The example shows a read followed by a network send. The contents of that send are unknown. The read alone is a reason to check whether the agent needs access to that file.
 
-| What Flowveil observed | What you can conclude |
-| --- | --- |
-| A helper had a private file open. | The file was open at the time of the snapshot. Whether the helper read it is unknown. |
-| The helper read 64 bytes from the file. | The read succeeded. You can check whether it made sense for the task. |
-| The same helper sent 512 bytes a second later. | The timing is worth reviewing. The contents of the transmission are unknown. |
+## What you can review
 
-## Platform support in the early preview
+- **Which private files did it read?** Flag reads under paths you choose, even if the process never sends a byte.
+- **Which tool accessed them?** Trace each observation back to the agent or one of its helpers.
+- **What happened next?** Review nearby network events in the same timeline.
 
-- **macOS** — Follow a running process and its children in a local dashboard. Charts show open files, connected peers, and processes over time. Sampling can miss brief activity.
-- **Linux x86_64** — Launch a command under the experimental recorder to see successful reads and network byte counts in an offline report.
+## Early preview
 
-You can exclude routine file activity before saving a report. Collection and analysis run locally, with no account, cloud service, or model calls required.
+**Linux x86_64** records selected operations for a command you launch and its descendants. **macOS** samples a running process tree and charts open files, connected peers, and processes. Snapshots can miss brief activity, and an open file alone can’t confirm a read.
 
-Flowveil is built in Rust and licensed under the [Apache License 2.0](https://github.com/Flowveil/.github/blob/main/LICENSE).
+You can exclude routine file activity before saving a report.
+
+[Share a use case](https://github.com/Flowveil/.github/issues/new) · [Apache License 2.0](https://github.com/Flowveil/.github/blob/main/LICENSE)
